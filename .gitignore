@@ -1,0 +1,11 @@
+# Copyrighted literature must not be published (public repo)
+*.pdf
+
+# Office lock/temp files
+~$*
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
